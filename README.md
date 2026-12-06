@@ -4,8 +4,7 @@
   <p>
     <a href="https://github.com/logxhl?tab=repositories"><img src="https://img.shields.io/badge/Unity-6%20%26%202022%20LTS-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /></a>
     <img src="https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-    <img src="https://img.shields.io/badge/Mobile-Android%20%7C%20WebGL-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile" />
-    <a href="https://logxhl.github.io/BuildWebGL/"><img src="https://img.shields.io/badge/WebGL-Play%20Live%20Demo-FF6B35?style=for-the-badge&logo=webgl&logoColor=white" alt="Live Demo" /></a>
+    <img src="https://img.shields.io/badge/Platform-Android%20%26%20Mobile-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile" />
   </p>
 </div>
 
@@ -49,7 +48,6 @@ Hi, I'm **Hoàng Hải Đăng** (`@logxhl`), a **Unity Game Developer** passiona
 | **[MoveStopMove2](https://github.com/logxhl/MoveStopMove2)** | 3D Arena Action<br>`Unity 2022.3` · `URP` | Move-stop auto-attack combat, virtual joystick, `Cinemachine` camera, `PoolManager`, ScriptableObject weapon database (`WeaponTableObject`), coin shop | [Code](https://github.com/logxhl/MoveStopMove2) |
 | **[Legends-Adventure](https://github.com/logxhl/Legends-Adventure)** | 2D Roguelike Dungeon<br>`Unity 2022.3` · `2D` | 34 C# scripts (`master` branch): procedural room generator, multi-enemy & boss fight AI, character selection, weapons, shop & minimap render texture | [Code](https://github.com/logxhl/Legends-Adventure) |
 | **[ZigZag_Game](https://github.com/logxhl/ZigZag_Game)** | 3D Endless Runner<br>`Unity 2022.3` | Procedural zigzag platform spawner, multi-vehicle selection, smooth camera follow, Unity Ads & AdMob integration (`master` branch) | [Code](https://github.com/logxhl/ZigZag_Game) |
-| **[BuildWebGL](https://github.com/logxhl/BuildWebGL)** | Playable WebGL Build<br>`Unity WebGL` | Live playable Unity game deployed via GitHub Pages | [Play Live](https://logxhl.github.io/BuildWebGL/) |
 
 ---
 
