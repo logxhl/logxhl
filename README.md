@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Ho%C3%A0ng%20Long&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Unity%20Game%20Developer%20%7C%20C%23%20%E2%80%A2%20Mobile%20Games%20%E2%80%A2%20URP%20%E2%80%A2%20Gameplay%20Systems&descAlignY=63&descSize=17" width="100%" alt="Hoàng Long Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Ho%C3%A0ng%20H%E1%BA%A3i%20%C4%90%C4%83ng&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Unity%20Game%20Developer%20%7C%20C%23%20%E2%80%A2%20Mobile%20Games%20%E2%80%A2%20URP%20%E2%80%A2%20Gameplay%20Systems&descAlignY=63&descSize=17" width="100%" alt="Hoàng Hải Đăng Banner" />
 
   <p>
     <a href="https://github.com/logxhl?tab=repositories"><img src="https://img.shields.io/badge/Unity-6%20%26%202022%20LTS-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /></a>
@@ -13,7 +13,7 @@
 
 ### About Me
 
-Hi, I'm **Hoàng Long** (`@logxhl`), a **Unity Game Developer** passionate about building responsive, polished mobile and casual games with clean, scalable C# architecture.
+Hi, I'm **Hoàng Hải Đăng** (`@logxhl`), a **Unity Game Developer** passionate about building responsive, polished mobile and casual games with clean, scalable C# architecture.
 
 - **Focus Areas:** Casual & Hybrid-Casual Mobile Games (Puzzle, Tile-Match, 3D Action, 2D Roguelike) using **Unity 6** & **Unity 2022 LTS**.
 - **Engineering Strengths:** Data-driven gameplay with `ScriptableObject`, Object Pooling, Custom Unity Editor Level Tools, UI Juice (`DOTween`, `AnimationSequencer`, Haptics), and URP optimization.
