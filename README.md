@@ -2,14 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Ho%C3%A0ng%20Long&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Unity%20Game%20Developer%20%7C%20C%23%20%E2%80%A2%20Mobile%20Games%20%E2%80%A2%20URP%20%E2%80%A2%20Gameplay%20Systems&descAlignY=63&descSize=17" width="100%" alt="Hoàng Long Banner" />
 
   <p>
-    <a href="https://github.com/logxhl?tab=repositories">
-      <img src="https://img.shields.io/badge/Unity-6%20%26%202022%20LTS-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-    </a>
+    <a href="https://github.com/logxhl?tab=repositories"><img src="https://img.shields.io/badge/Unity-6%20%26%202022%20LTS-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /></a>
     <img src="https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
     <img src="https://img.shields.io/badge/Mobile-Android%20%7C%20WebGL-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile" />
-    <a href="https://logxhl.github.io/BuildWebGL/">
-      <img src="https://img.shields.io/badge/WebGL-Play%20Live%20Demo-FF6B35?style=for-the-badge&logo=webgl&logoColor=white" alt="Live Demo" />
-    </a>
+    <a href="https://logxhl.github.io/BuildWebGL/"><img src="https://img.shields.io/badge/WebGL-Play%20Live%20Demo-FF6B35?style=for-the-badge&logo=webgl&logoColor=white" alt="Live Demo" /></a>
   </p>
 </div>
 
@@ -66,21 +62,18 @@ Hi, I'm **Hoàng Long** (`@logxhl`), a **Unity Game Developer** passionate about
 
 ---
 
-### GitHub Stats
+### Activity & Connect
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=logxhl&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="logxhl GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=logxhl&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/Contributions-530%2B%20This%20Year-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
+    <img src="https://img.shields.io/badge/Public%20Projects-15%2B%20Repositories-0EA5E9?style=for-the-badge&logo=git&logoColor=white" alt="Public Projects" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open to Opportunities" />
+  </p>
   <p><strong>Open to Unity Game Developer opportunities & collaborations!</strong></p>
-  <a href="https://github.com/logxhl">
-    <img src="https://img.shields.io/badge/GitHub-logxhl-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/MoChooStudio">
-    <img src="https://img.shields.io/badge/Studio-MoChooStudio-6366F1?style=for-the-badge&logo=unity&logoColor=white" alt="MoChooStudio" />
-  </a>
+  <p>
+    <a href="https://github.com/logxhl"><img src="https://img.shields.io/badge/GitHub-logxhl-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://github.com/MoChooStudio"><img src="https://img.shields.io/badge/Studio-MoChooStudio-6366F1?style=for-the-badge&logo=unity&logoColor=white" alt="MoChooStudio" /></a>
+  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=95&section=footer" width="100%" alt="Footer Wave" />
 </div>
