@@ -42,7 +42,7 @@ Hi, I'm **Hoàng Hải Đăng** (`@logxhl`), a **Unity Game Developer** passiona
 
 | Project | Genre & Engine | Highlights & Engineering | Links |
 | :--- | :--- | :--- | :---: |
-| **[TrafficJam](https://github.com/logxhl/TrafficJam)** | 3D Bus / Traffic Puzzle<br>`Unity 6` · `URP` | Raycast multi-size vehicle system, guest queue pooling, `IsometricLevelGenerator` & `MapLayoutTool` Editor tools, custom HLSL shader, AdMob & AppLovin MAX | [Code](https://github.com/logxhl/TrafficJam) |
+| **[TrafficJam](https://github.com/logxhl/TrafficJam)** | 2D Bus / Traffic Puzzle<br>`Unity 6` · `URP` | Raycast multi-size vehicle system, guest queue pooling, `IsometricLevelGenerator` & `MapLayoutTool` Editor tools, custom HLSL shader, AdMob & AppLovin MAX | [Code](https://github.com/logxhl/TrafficJam) |
 | **[TripleTileMatch](https://github.com/logxhl/TripleTileMatch)** | Layered Tile-Match Puzzle<br>`Unity 6` · `URP` | Multi-layer tile matching & tray sorter, booster skill system, `DOTween` juice, haptics, camera shake, SafeArea UI, level spawn tool | [Code](https://github.com/logxhl/TripleTileMatch) |
 | **[Toad-Sama-The-Dicey-World](https://github.com/logxhl/Toad-Sama-The-Dicey-World)** | Grid Dice & Terrain Puzzle<br>`Unity 6` · `Android` | Dice-driven terrain spawning mechanic, ScriptableObject level & tile data (`LevelDataAsset`), hold-to-move controls, save persistence, Gizmo grid tools | [Code](https://github.com/logxhl/Toad-Sama-The-Dicey-World) |
 | **[MoveStopMove](https://github.com/logxhl/MoveStopMove)** | 3D Arena Action<br>`Unity 6` · `URP` | Move-stop auto-attack combat, virtual joystick, `Cinemachine` camera, `PoolManager`, ScriptableObject weapon database (`WeaponTableObject`), coin shop | [Code](https://github.com/logxhl/MoveStopMove) |
